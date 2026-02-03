@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Kiara 💗</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="bgMusic" src="untauchable.mp3" preload="auto" loop></audio>
+
+    <div class="background-decor">
+        <div class="cloud c1">☁️</div>
+        <div class="cloud c2">☁️</div>
+    </div>
+
+    <div class="main-app">
+        <div id="login-screen" class="card active">
+            <img src="hellokitty1.gif" alt="Kitty" class="kitty-gif-small">
+            <h2>Área Privada 🎀</h2>
+            <p>El usuario es <b>Kiara</b>, pero la contraseña la debes adivinar tú.</p>
+            <p class="hint">💡 Pista: Una fecha increíble para ambos</p>
+            
+            <div class="login-form">
+                <input type="text" id="userInput" value="Kiara" readonly>
+                <input type="password" id="passInput" placeholder="Contraseña (DDMMYY)">
+                <button class="primary-btn" onclick="checkLogin()">Entrar 🌸</button>
+            </div>
+            <p id="error-msg" class="error">¡Contraseña incorrecta! Inténtalo de nuevo 🎀</p>
+        </div>
+
+        <div id="main-content" style="display: none; height: 100%; flex-direction: column;">
+            <header>
+                <h1 class="title">Para Kiara 🎀</h1>
+                <div class="progress-wrapper">
+                    <div id="bar"></div>
+                </div>
+            </header>
+
+            <div id="content-area">
+                <section class="active card">
+                    <div class="img-container">
+                        <img src="hellokitty1.gif" alt="Bienvenida">
+                    </div>
+                    <h2>Hola Kiara 💗</h2>
+                    <p>Este pequeño mundo fue creado con cada pensamiento que me lleva a ti.</p>
+                    <button class="primary-btn" onclick="next()">Entrar 🌸</button>
+                </section>
+
+                <section class="card">
+                    <h2>Un jueguito suave 🌷</h2>
+                    <p>Elige lo que más te represente</p>
+                    <div class="choice-box">
+                        <button class="choice-btn" onclick="choose('amor')">💖 Amor</button>
+                        <button class="choice-btn" onclick="choose('paz')">🌷 Paz</button>
+                    </div>
+                    <p id="choiceResult" class="fade-text"></p>
+                    <button class="primary-btn" onclick="next()">Seguir 🎀</button>
+                </section>
+
+                <section class="card">
+                    <div class="img-container">
+                        <img src="hellokitty2.jpg" alt="Sentimientos">
+                    </div>
+                    <h2>Lo que siento 🧠💞</h2>
+                    <p class="type-text">No es solo querer. Es cuidarte sin ruido. Pensarte sin cansancio. Elegirte sin dudas.</p>
+                    <button class="primary-btn" onclick="next()">Más 🌸</button>
+                </section>
+
+                <section id="final-card" class="card">
+                    <h2>Kiara 💗</h2>
+                    <p>Renzo no promete perfección. Promete presencia, cuidado y elección.</p>
+                    <p class="question">¿Quieres ser mi San Valentín? 🌹</p>
+                    <div class="final-actions">
+                        <button class="yes-btn" onclick="finalYes()">¡Sí! 💖</button>
+                        <button class="shy-btn" onclick="shy()">Me da vergüenza 🙈</button>
+                    </div>
+                </section>
+
+                <section id="success" class="card">
+                    <div class="img-container">
+                        <img src="hellokitty3.png" alt="Final">
+                    </div>
+                    <h2>¡Gracias por decir sí! 🎀</h2>
+                    <p>Este recuerdo ya vive aquí.<br>Con amor, Renzo 💗</p>
+                </section>
+            </div>
+
+            <footer>
+                <div class="stats">Amor: <span id="love-num">0</span> 💗</div>
+                <div class="kitty-icon" onclick="petKitty()">🐱</div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
